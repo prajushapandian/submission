@@ -1,0 +1,5 @@
+{
+ "expected_correct": 27,
+ "expected_brier": 0.17,
+ "how_you_measured": "I read each confidence as a calibrated probability: expected correct is the sum of the 30 confidences (27.2, rounded), and expected Brier is the mean over claims of the expected score if the stated confidence were exactly right (a right answer at confidence c scores (1-c)^2 + 2((1-c)/2)^2, a wrong one at least ~1.0+). Since I am uncertain about a few judgement calls (c-09 wording of Art. 126, c-13/c-24 literal readings, and whether the unverifiable items could in fact be checked), I shaded the most doubtful ones to 0.62-0.82; I expect roughly 27 of 30 correct."
+}
